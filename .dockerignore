@@ -1,0 +1,7 @@
+node_modules
+.git
+.downloads
+dist
+__pycache__
+*.pyc
+python-packages

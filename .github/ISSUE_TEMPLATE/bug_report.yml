@@ -1,0 +1,47 @@
+name: Bug report
+description: Report a reproducible problem with NovaFetch
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Do not include private links, cookies, credentials, or personal data.
+  - type: input
+    id: version
+    attributes:
+      label: NovaFetch version or commit
+      placeholder: e.g. main at abc1234
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Platform and URL type
+      description: Name the platform and whether the URL is a public video, without posting the URL itself.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Provide safe, reproducible steps.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior and error message
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Runtime environment
+      placeholder: Node.js, Python, OS, local or Render
+    validations:
+      required: false

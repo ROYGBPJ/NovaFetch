@@ -1,0 +1,13 @@
+{
+  "name": "novafetch",
+  "version": "1.0.0",
+  "description": "Open-source public video downloader for supported platforms",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node server.mjs",
+    "service": "node server.mjs",
+    "test": "node test-service.mjs"
+  }
+}

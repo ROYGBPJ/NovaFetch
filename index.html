@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f9fc">
+  <meta name="application-name" content="NovaFetch">
+  <meta property="og:title" content="NovaFetch — Open Source Video Downloader">
+  <meta property="og:description" content="One link. Your video. Ready to go.">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <meta name="description" content="Save public videos from supported sites.">
+  <title>NovaFetch — Open Source Video Downloader</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="NovaFetch home"><span class="brand-icon" aria-hidden="true">↓</span><span>NovaFetch</span></a>
+    <nav aria-label="Main navigation"><a href="#how">How it works</a><a href="#supported">Supported sites</a></nav>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> SIMPLE VIDEO SAVING</p>
+        <h1>Your favorite videos,<br><span>ready for later.</span></h1>
+        <p class="intro">Paste a public video link to check whether a download is available. No account needed for public posts.</p>
+        <p class="permission"><span aria-hidden="true">✓</span> Save only videos you own or have permission to download.</p>
+      </div>
+      <section class="download-card" aria-labelledby="card-title">
+        <div class="card-heading"><div class="card-icon" aria-hidden="true">↓</div><div><h2 id="card-title">Video downloader</h2><p>Paste a link to get started</p></div></div>
+        <form id="download-form" novalidate>
+          <label for="video-url">Video URL</label>
+          <div class="input-wrap"><span aria-hidden="true">↗</span><input id="video-url" name="url" type="url" placeholder="https://paste-a-video-link.com" autocomplete="url" required><button type="button" id="paste-button">Paste</button></div>
+          <p class="field-hint">Public posts only. Private or restricted videos are not supported.</p>
+          <button class="submit-button" id="submit-button" type="submit"><span>Check video</span><b aria-hidden="true">→</b></button>
+          <div class="status" id="status" role="status" aria-live="polite" hidden></div>
+        </form>
+        <p class="card-footnote"><span aria-hidden="true">▣</span> Your link is processed by the NovaFetch download service.</p>
+      </section>
+      <span class="hero-orb orb-one" aria-hidden="true"></span><span class="hero-orb orb-two" aria-hidden="true"></span>
+    </section>
+
+    <section class="supported" id="supported" aria-label="Supported platforms"><span class="supported-label">SUPPORTED SITES</span><span class="site-chip">YouTube</span><span class="site-chip">TikTok</span><span class="site-chip">Instagram</span><span class="site-chip">Facebook</span></section>
+
+    <section class="how" id="how">
+      <div class="section-heading"><p class="eyebrow"><span></span> QUICK AND STRAIGHTFORWARD</p><h2>How it works</h2><p>Three simple steps from link to file.</p></div>
+      <div class="steps">
+        <article><span class="number">01</span><span class="step-icon purple" aria-hidden="true">↗</span><h3>Copy a video link</h3><p>Choose a public post and copy its web address.</p></article>
+        <article><span class="number">02</span><span class="step-icon green" aria-hidden="true">⌁</span><h3>Paste it above</h3><p>We check whether the public video can be retrieved.</p></article>
+        <article><span class="number">03</span><span class="step-icon amber" aria-hidden="true">↓</span><h3>Save your video</h3><p>Download the available file to your own device.</p></article>
+      </div>
+    </section>
+    <section class="notice"><h2>Please respect creators</h2><p>Use downloads only for content you own or have permission to save. Private, login-only, live, and DRM-protected videos are not available.</p></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#top"><span class="brand-icon" aria-hidden="true">↓</span><span>NovaFetch</span></a><p>One link. Your video. Ready to go.</p></footer>
+</body>
+</html>
